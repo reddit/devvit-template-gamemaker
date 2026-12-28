@@ -118,7 +118,7 @@ This command does several things:
 
 - Starts a local development server
 - Uploads your app to Reddit's Devvit platform
-- Provides a link to test your app on Reddit (not clickable - you will need to copy/paste it manually the first time and thereafter can just refresh your browser tab
+- Provides a link to test your app on Reddit (not clickable - you will need to copy/paste it manually the first time and thereafter can just refresh your browser tab)
 - **Watches for file changes** and automatically re-uploads them
 
 It should look something like this:
@@ -236,7 +236,7 @@ This submits your app for Reddit's review process. For more information about th
 
 ## GameMaker Reddit Demo
 
-The [GameMaker Reddit Demo](https://github.com/YoYoGames/GM-RedditDemo/) provides developers with an example usecase and additional tools for developing games for Reddit.
+The [GameMaker Reddit Demo](https://github.com/YoYoGames/GM-RedditDemo/) provides developers with an example use case and additional tools for developing games for Reddit.
 
 ---
 
@@ -273,7 +273,7 @@ router.post('/api/save-score', async (req, res) => {
 
 ### Type Definitions
 
-Add API types in `src/shared/types/api.ts`:
+Add API types in `src/shared/api.ts`:
 
 ```typescript
 export type SaveScoreRequest = {
