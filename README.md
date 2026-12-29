@@ -5,4 +5,4 @@ This is intended as a GameMaker wasm equivalent to the Devvit templates and is b
 
 ## Get Started
 
-For instructions on how to get setup as a Reddit developer and start deploying GameMaker games to reddit, see [How To Build](docs/HowToBuild.md)
+For instructions on how to get set up as a Reddit developer and start deploying GameMaker games to reddit, see [How To Build](docs/HowToBuild.md)
